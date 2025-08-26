@@ -1,0 +1,209 @@
+{
+  "header": {
+    "nav": {
+      "home": "Home",
+      "treatments": "Treatments & Services",
+      "about": "About Us",
+      "contact": "Contact"
+    },
+    "languageSelector": "Language"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Israel Med Companion: Your Health, Our Priority",
+      "subtitle": "Welcome to Israel Med Companion! We are dedicated to providing you with world-class medical care and personalized support throughout your healthcare journey in Israel.",
+      "cta": "Contact Us for a Free Consultation"
+    },
+    "whyIsrael": {
+      "title": "Why Choose Medical Care in Israel?",
+      "benefits": [
+        {
+          "title": "World-Class Medical Expertise",
+          "description": "Access cutting-edge treatments and innovative medical technologies."
+        },
+        {
+          "title": "High-Quality Healthcare System",
+          "description": "Israel's healthcare system is ranked among the best globally."
+        },
+        {
+          "title": "Personalized Care",
+          "description": "Receive individualized attention and support tailored to your needs."
+        },
+        {
+          "title": "Cost-Effective Solutions",
+          "description": "Affordable medical care without compromising on quality."
+        }
+      ]
+    },
+    "services": {
+      "title": "Our Medical Services",
+      "description": "Comprehensive healthcare solutions tailored to your needs",
+      "items": [
+        {
+          "title": "Cardiology",
+          "description": "Advanced cardiac care with minimally invasive procedures and innovative treatments for heart conditions."
+        },
+        {
+          "title": "Orthopedics",
+          "description": "State-of-the-art orthopedic surgery and rehabilitation for joint replacements and sports injuries."
+        },
+        {
+          "title": "Oncology",
+          "description": "Comprehensive cancer care with personalized treatment plans and access to clinical trials."
+        },
+        {
+          "title": "Neurology",
+          "description": "Expert neurological care for complex conditions with advanced diagnostic and treatment technologies."
+        },
+        {
+          "title": "Fertility Treatments",
+          "description": "Cutting-edge reproductive medicine services with high success rates and personalized care."
+        },
+        {
+          "title": "Cosmetic Surgery",
+          "description": "Safe and effective aesthetic procedures performed by board-certified plastic surgeons."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "What Our Patients Say",
+      "description": "Hear from patients who have experienced our exceptional care",
+      "items": [
+        {
+          "name": "Sarah Johnson",
+          "country": "United States",
+          "text": "The care I received in Israel was beyond my expectations. The medical team was professional and compassionate throughout my entire journey.",
+          "rating": 5
+        },
+        {
+          "name": "Mohammed Al-Rashid",
+          "country": "United Arab Emirates",
+          "text": "Israel Med Companion made my complex surgery seamless. Their coordination and follow-up care were exceptional.",
+          "rating": 5
+        },
+        {
+          "name": "Elena Petrova",
+          "country": "Russia",
+          "text": "The fertility treatment success rate is impressive. The doctors took the time to understand my unique situation and provided personalized care.",
+          "rating": 4
+        },
+        {
+          "name": "David Cohen",
+          "country": "United Kingdom",
+          "text": "After trying multiple treatments elsewhere, I found the solution I needed in Israel. The expertise here is unmatched.",
+          "rating": 5
+        }
+      ]
+    },
+    "doctors": {
+      "title": "Our Medical Experts",
+      "description": "Meet our team of internationally recognized specialists",
+      "items": [
+        {
+          "name": "Dr. Yael Goldstein",
+          "specialty": "Cardiology",
+          "credentials": "MD, FACC, FESC",
+          "achievements": "20+ years experience, pioneered minimally invasive heart procedures"
+        },
+        {
+          "name": "Prof. David Rosenberg",
+          "specialty": "Oncology",
+          "credentials": "MD, PhD, FACP",
+          "achievements": "Leading researcher in immunotherapy, 150+ publications"
+        },
+        {
+          "name": "Dr. Sarah Cohen",
+          "specialty": "Neurosurgery",
+          "credentials": "MD, FAANS",
+          "achievements": "Expert in complex brain and spine surgeries, 15+ years experience"
+        },
+        {
+          "name": "Prof. Michael Levy",
+          "specialty": "Orthopedics",
+          "credentials": "MD, FAAOS",
+          "achievements": "Inventor of innovative joint replacement techniques"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions or ready to start your medical journey? Contact us today for a free consultation.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "country": "Country",
+      "interest": "Medical Interest",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "interests": [
+        "Cardiology",
+        "Orthopedics",
+        "Oncology",
+        "Neurology",
+        "Fertility Treatments",
+        "Cosmetic Surgery",
+        "Other"
+      ]
+    },
+    "contactInfo": {
+      "title": "Contact Information",
+      "address": "123 Medical Street, Health City, Israel",
+      "phone": "+972-123-456-7890",
+      "email": "info@israelmedcompanion.com",
+      "hours": "Monday - Friday: 9:00 AM - 6:00 PM"
+    }
+  },
+  "about": {
+    "title": "About Israel Med Companion",
+    "subtitle": "Your trusted partner for world-class medical care in Israel",
+    "story": {
+      "title": "Our Story",
+      "content": "Founded in 2010, Israel Med Companion was born from a vision to bridge the gap between international patients and Israel's world-renowned healthcare system. Our founder, Dr. Rachel Mizrahi, recognized that while Israel offered cutting-edge medical treatments, many international patients struggled with logistics, language barriers, and cultural differences. Since then, we've helped over 10,000 patients from 80+ countries receive exceptional medical care while providing personalized support throughout their journey."
+    },
+    "team": {
+      "title": "Our Leadership Team",
+      "members": [
+        {
+          "name": "Dr. Rachel Mizrahi",
+          "position": "Founder & CEO",
+          "bio": "Dr. Mizrahi is a renowned cardiologist with over 20 years of experience. She holds an MD from Hebrew University and completed her fellowship at Johns Hopkins Hospital."
+        },
+        {
+          "name": "David Cohen",
+          "position": "Chief Operations Officer",
+          "bio": "David brings 15 years of healthcare administration experience, having previously managed operations at two of Israel's largest medical centers."
+        },
+        {
+          "name": "Sarah Goldberg",
+          "position": "Patient Services Director",
+          "bio": "Sarah leads our multilingual patient support team, ensuring seamless communication and care coordination for international patients."
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Accreditations & Certifications",
+      "items": [
+        "ISO 9001:2015 Certified",
+        "Joint Commission International Accredited",
+        "Israeli Ministry of Health Approved",
+        "Global Healthcare Accreditation (GHA) Certified"
+      ]
+    }
+  },
+  "footer": {
+    "links": {
+      "home": "Home",
+      "treatments": "Treatments & Services",
+      "about": "About Us",
+      "contact": "Contact"
+    },
+    "contact": {
+      "title": "Contact Information",
+      "address": "123 Medical Street, Health City, Israel",
+      "phone": "+972-123-456-7890",
+      "email": "info@israelmedcompanion.com"
+    }
+  }
+}
