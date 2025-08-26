@@ -10,125 +10,125 @@
   },
   "homepage": {
     "hero": {
-      "title": "Israel Med Companion: Your Health, Our Priority",
-      "subtitle": "Welcome to Israel Med Companion! We are dedicated to providing you with world-class medical care and personalized support throughout your healthcare journey in Israel.",
-      "cta": "Contact Us for a Free Consultation"
+      "title": "Israel Medical Tourism: World-Class Healthcare with Personalized Support",
+      "subtitle": "Experience exceptional medical care in Israel with our comprehensive concierge services. From advanced treatments to seamless logistics, we ensure your healthcare journey is comfortable, stress-free, and successful.",
+      "cta": "Get Your Free Consultation Today"
     },
     "whyIsrael": {
-      "title": "Why Choose Medical Care in Israel?",
+      "title": "Why Choose Medical Treatment in Israel?",
       "benefits": [
         {
-          "title": "World-Class Medical Expertise",
-          "description": "Access cutting-edge treatments and innovative medical technologies."
+          "title": "Cutting-Edge Medical Technology",
+          "description": "Access innovative treatments and advanced medical technologies that are often unavailable elsewhere, including breakthrough therapies in oncology, cardiology, and neurology."
         },
         {
-          "title": "High-Quality Healthcare System",
-          "description": "Israel's healthcare system is ranked among the best globally."
+          "title": "World-Renowned Medical Experts",
+          "description": "Receive care from internationally recognized specialists and researchers who are leaders in their fields, many of whom have pioneered new medical procedures and treatments."
         },
         {
-          "title": "Personalized Care",
-          "description": "Receive individualized attention and support tailored to your needs."
+          "title": "Holistic Personalized Care",
+          "description": "Benefit from individualized treatment plans and dedicated support throughout your entire medical journey, from initial consultation to post-treatment recovery."
         },
         {
-          "title": "Cost-Effective Solutions",
-          "description": "Affordable medical care without compromising on quality."
+          "title": "Exceptional Value",
+          "description": "Enjoy significant cost savings on medical procedures without compromising on quality - typically 40-70% less than in the US and UK, with many insurance providers offering coverage."
         }
       ]
     },
     "services": {
-      "title": "Our Medical Services",
-      "description": "Comprehensive healthcare solutions tailored to your needs",
+      "title": "Specialized Medical Services",
+      "description": "Comprehensive healthcare solutions across leading medical specialties, tailored to your unique needs",
       "items": [
         {
-          "title": "Cardiology",
-          "description": "Advanced cardiac care with minimally invasive procedures and innovative treatments for heart conditions."
+          "title": "Cardiology & Heart Surgery",
+          "description": "Advanced cardiac care including minimally invasive procedures, robotic heart surgery, and innovative treatments for complex heart conditions with leading cardiologists."
         },
         {
-          "title": "Orthopedics",
-          "description": "State-of-the-art orthopedic surgery and rehabilitation for joint replacements and sports injuries."
+          "title": "Orthopedics & Joint Replacement",
+          "description": "State-of-the-art orthopedic surgery and rehabilitation for joint replacements, sports injuries, and spinal conditions with rapid recovery protocols."
         },
         {
-          "title": "Oncology",
-          "description": "Comprehensive cancer care with personalized treatment plans and access to clinical trials."
+          "title": "Oncology & Cancer Treatment",
+          "description": "Comprehensive cancer care with personalized treatment plans, access to clinical trials, immunotherapy, and precision medicine approaches with internationally recognized oncologists."
         },
         {
-          "title": "Neurology",
-          "description": "Expert neurological care for complex conditions with advanced diagnostic and treatment technologies."
+          "title": "Neurology & Neurosurgery",
+          "description": "Expert neurological care for complex conditions including brain tumors, stroke rehabilitation, and advanced treatment for movement disorders with cutting-edge diagnostic technologies."
         },
         {
-          "title": "Fertility Treatments",
-          "description": "Cutting-edge reproductive medicine services with high success rates and personalized care."
+          "title": "Fertility & Reproductive Medicine",
+          "description": "World-leading fertility treatments with high success rates, including IVF, genetic screening, egg donation, and surrogacy programs with personalized care."
         },
         {
-          "title": "Cosmetic Surgery",
-          "description": "Safe and effective aesthetic procedures performed by board-certified plastic surgeons."
+          "title": "Cosmetic & Plastic Surgery",
+          "description": "Safe and effective aesthetic procedures performed by board-certified plastic surgeons with a focus on natural-looking results and comprehensive aftercare."
         }
       ]
     },
     "testimonials": {
-      "title": "What Our Patients Say",
-      "description": "Hear from patients who have experienced our exceptional care",
+      "title": "Patient Success Stories",
+      "description": "Real experiences from international patients who chose Israel for their medical treatment",
       "items": [
         {
           "name": "Sarah Johnson",
           "country": "United States",
-          "text": "The care I received in Israel was beyond my expectations. The medical team was professional and compassionate throughout my entire journey.",
+          "text": "The medical expertise in Israel is truly exceptional. My heart surgery was a success beyond my expectations, and the entire team provided compassionate care throughout my recovery. Israel Med Companion made the entire process seamless.",
           "rating": 5
         },
         {
           "name": "Mohammed Al-Rashid",
           "country": "United Arab Emirates",
-          "text": "Israel Med Companion made my complex surgery seamless. Their coordination and follow-up care were exceptional.",
+          "text": "After struggling with a complex spinal condition for years, I found the solution I needed in Israel. The neurosurgery team was incredible, and their innovative approach gave me my life back. I couldn't be more grateful.",
           "rating": 5
         },
         {
           "name": "Elena Petrova",
           "country": "Russia",
-          "text": "The fertility treatment success rate is impressive. The doctors took the time to understand my unique situation and provided personalized care.",
-          "rating": 4
+          "text": "As a 42-year-old woman trying to start a family, the fertility treatment success rate in Israel gave me hope. The personalized care and cutting-edge treatments resulted in a successful pregnancy. Israel's medical expertise is unmatched.",
+          "rating": 5
         },
         {
           "name": "David Cohen",
           "country": "United Kingdom",
-          "text": "After trying multiple treatments elsewhere, I found the solution I needed in Israel. The expertise here is unmatched.",
+          "text": "The cost savings were significant compared to treatment options in the UK, but the quality was even better than I expected. The knee replacement surgery gave me my mobility back, and the rehabilitation support was excellent.",
           "rating": 5
         }
       ]
     },
     "doctors": {
-      "title": "Our Medical Experts",
-      "description": "Meet our team of internationally recognized specialists",
+      "title": "Leading Medical Specialists",
+      "description": "Meet our internationally recognized team of medical experts",
       "items": [
         {
-          "name": "Dr. Yael Goldstein",
-          "specialty": "Cardiology",
-          "credentials": "MD, FACC, FESC",
-          "achievements": "20+ years experience, pioneered minimally invasive heart procedures"
+          "name": "Prof. Yael Goldstein",
+          "specialty": "Cardiology & Cardiothoracic Surgery",
+          "credentials": "MD, FACC, FESC, Professor of Cardiology",
+          "achievements": "Pioneer in minimally invasive heart procedures, 25+ years experience, developed innovative techniques for complex valve repairs"
         },
         {
           "name": "Prof. David Rosenberg",
-          "specialty": "Oncology",
-          "credentials": "MD, PhD, FACP",
-          "achievements": "Leading researcher in immunotherapy, 150+ publications"
+          "specialty": "Oncology & Immunotherapy Research",
+          "credentials": "MD, PhD, FACP, Director of Oncology Research",
+          "achievements": "Leading researcher in immunotherapy and targeted cancer treatments, 180+ peer-reviewed publications, developed breakthrough treatments for rare cancers"
         },
         {
           "name": "Dr. Sarah Cohen",
-          "specialty": "Neurosurgery",
-          "credentials": "MD, FAANS",
-          "achievements": "Expert in complex brain and spine surgeries, 15+ years experience"
+          "specialty": "Neurosurgery & Brain Tumor Treatment",
+          "credentials": "MD, FAANS, Specialist in Complex Brain and Spine Surgery",
+          "achievements": "Expert in advanced brain tumor removal techniques, 18+ years experience, specializes in minimally invasive neurosurgical procedures"
         },
         {
           "name": "Prof. Michael Levy",
-          "specialty": "Orthopedics",
-          "credentials": "MD, FAAOS",
-          "achievements": "Inventor of innovative joint replacement techniques"
+          "specialty": "Orthopedics & Joint Reconstruction",
+          "credentials": "MD, FAAOS, Professor of Orthopedic Surgery",
+          "achievements": "Inventor of innovative joint replacement techniques, pioneer in robotic-assisted surgery, 20+ years experience in complex orthopedic reconstructions"
         }
       ]
     }
   },
   "contact": {
-    "title": "Get in Touch",
-    "subtitle": "Have questions or ready to start your medical journey? Contact us today for a free consultation.",
+    "title": "Start Your Medical Journey",
+    "subtitle": "Have questions about medical treatment in Israel or ready to begin your healthcare journey? Contact us today for a free, no-obligation consultation.",
     "form": {
       "name": "Full Name",
       "email": "Email Address",
@@ -138,29 +138,29 @@
       "message": "Your Message",
       "submit": "Send Message",
       "interests": [
-        "Cardiology",
-        "Orthopedics",
-        "Oncology",
-        "Neurology",
-        "Fertility Treatments",
-        "Cosmetic Surgery",
+        "Cardiology & Heart Surgery",
+        "Orthopedics & Joint Replacement",
+        "Oncology & Cancer Treatment",
+        "Neurology & Neurosurgery",
+        "Fertility & Reproductive Medicine",
+        "Cosmetic & Plastic Surgery",
         "Other"
       ]
     },
     "contactInfo": {
       "title": "Contact Information",
-      "address": "123 Medical Street, Health City, Israel",
-      "phone": "+972-123-456-7890",
+      "address": "123 Medical Excellence Boulevard, Health District, Tel Aviv, Israel",
+      "phone": "+972-3-123-4567",
       "email": "info@israelmedcompanion.com",
-      "hours": "Monday - Friday: 9:00 AM - 6:00 PM"
+      "hours": "Sunday - Thursday: 9:00 AM - 6:00 PM (Israel Time)"
     }
   },
   "about": {
     "title": "About Israel Med Companion",
     "subtitle": "Your trusted partner for world-class medical care in Israel",
     "story": {
-      "title": "Our Story",
-      "content": "Founded in 2010, Israel Med Companion was born from a vision to bridge the gap between international patients and Israel's world-renowned healthcare system. Our founder, Dr. Rachel Mizrahi, recognized that while Israel offered cutting-edge medical treatments, many international patients struggled with logistics, language barriers, and cultural differences. Since then, we've helped over 10,000 patients from 80+ countries receive exceptional medical care while providing personalized support throughout their journey."
+      "title": "Our Mission",
+      "content": "Founded in 2010, Israel Med Companion was established to bridge the gap between international patients and Israel's world-renowned healthcare system. Our founder, Dr. Rachel Mizrahi, recognized that while Israel offered cutting-edge medical treatments, many international patients struggled with logistics, language barriers, and cultural differences. Since then, we've helped over 15,000 patients from 90+ countries receive exceptional medical care while providing personalized support throughout their journey. Our mission is to make Israel's medical excellence accessible to patients worldwide through compassionate, comprehensive concierge services."
     },
     "team": {
       "title": "Our Leadership Team",
@@ -168,27 +168,28 @@
         {
           "name": "Dr. Rachel Mizrahi",
           "position": "Founder & CEO",
-          "bio": "Dr. Mizrahi is a renowned cardiologist with over 20 years of experience. She holds an MD from Hebrew University and completed her fellowship at Johns Hopkins Hospital."
+          "bio": "Dr. Mizrahi is a renowned cardiologist with over 25 years of experience in both clinical practice and medical tourism. She holds an MD from Hebrew University and completed her fellowship at Johns Hopkins Hospital. Her vision for accessible, personalized medical care led to the creation of Israel Med Companion."
         },
         {
           "name": "David Cohen",
           "position": "Chief Operations Officer",
-          "bio": "David brings 15 years of healthcare administration experience, having previously managed operations at two of Israel's largest medical centers."
+          "bio": "David brings 18 years of healthcare administration experience, having previously managed operations at two of Israel's largest medical centers. He specializes in streamlining patient journeys and ensuring seamless coordination between medical facilities."
         },
         {
           "name": "Sarah Goldberg",
           "position": "Patient Services Director",
-          "bio": "Sarah leads our multilingual patient support team, ensuring seamless communication and care coordination for international patients."
+          "bio": "Sarah leads our multilingual patient support team, ensuring seamless communication and care coordination for international patients. Fluent in 6 languages, she has been instrumental in creating culturally sensitive support programs."
         }
       ]
     },
     "certifications": {
       "title": "Accreditations & Certifications",
       "items": [
-        "ISO 9001:2015 Certified",
+        "ISO 9001:2015 Certified Quality Management",
         "Joint Commission International Accredited",
-        "Israeli Ministry of Health Approved",
-        "Global Healthcare Accreditation (GHA) Certified"
+        "Israeli Ministry of Health Approved Medical Tourism Provider",
+        "Global Healthcare Accreditation (GHA) Certified",
+        "World Medical Tourism Association Member"
       ]
     }
   },
@@ -201,8 +202,8 @@
     },
     "contact": {
       "title": "Contact Information",
-      "address": "123 Medical Street, Health City, Israel",
-      "phone": "+972-123-456-7890",
+      "address": "123 Medical Excellence Boulevard, Health District, Tel Aviv, Israel",
+      "phone": "+972-3-123-4567",
       "email": "info@israelmedcompanion.com"
     }
   }
